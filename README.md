@@ -15,7 +15,11 @@ Test it:
 
 Deploy:
 * Pushing to `master` runs a GitHub Actions workflow that syncs `www` to `s3://andrewmacheret.com/projects/map-game` and invalidates the CloudFront cache.
-* It signs in to AWS with GitHub OIDC using the IAM role in the `AWS_ROLE_ARN` repo variable.
+* It signs in to AWS with GitHub OIDC using the IAM role in the `AWS_ROLE_ARN` repo variable, and reads the CloudFront distribution ID from the `CLOUDFRONT_DISTRIBUTION_ID` repo variable.
+
+## Run your own copy
+
+Follow the [shared steps](https://github.com/andrewmacheret/andrewmacheret.com#running-your-own-copy-of-a-project) for hosting and the deploy workflow. The World Bank API needs no key. Highmaps is free for personal and non-commercial sites, and other uses need a [Highcharts license](https://shop.highcharts.com/).
 
 ## Health check
 
